@@ -1,0 +1,1 @@
+"""CCTV Vision application package."""

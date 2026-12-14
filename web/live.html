@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Monitoring: vision</title>
+  <link rel="icon" type="image/png" href="assets/img/lambang-ugm-emas.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600;700&family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0B457F', primarydk: '#07315C', gold: '#FFD42B', golddark: '#E6BC19',
+            body: '#475569', bodydark: '#AEB7C0', stroke: '#E2E8F0', whiter: '#F5F7FD',
+            boxdark: '#24303F', 'boxdark-2': '#1A222C', strokedark: '#2E3A47', 'meta-2': '#EFF4FB',
+          },
+          fontFamily: { sans: ['"Open Sans"', 'system-ui', 'sans-serif'], ugmserif: ['"EB Garamond"', 'Georgia', 'serif'] },
+          boxShadow: { default: '0px 8px 13px -3px rgba(0,0,0,0.07)' },
+          borderRadius: { sm: '10px' },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-whiter dark:bg-boxdark-2 font-sans text-[#1A1A1A] dark:text-bodydark antialiased">
+<div class="flex h-screen overflow-hidden">
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar" class="fixed left-0 top-0 z-40 flex h-screen w-72 -translate-x-full flex-col overflow-y-hidden bg-primarydk duration-300 ease-linear lg:static lg:translate-x-0">
+    <div class="flex items-center gap-4 px-6 py-6">
+      <div class="flex h-10 w-10 shrink-0 items-center justify-center">
+        <img src="assets/img/lambang-ugm-emas.png" alt="Lambang Universitas Gadjah Mada" class="h-10 w-10 object-contain" />
+      </div>
+      <div class="min-w-0">
+        <h1 class="flex items-center text-[24px] font-extrabold tracking-tight text-white leading-none select-none" aria-label="vision">
+          <span>visi</span><span class="relative mx-[1.5px] inline-flex h-[0.72em] w-[0.72em] translate-y-[0.09em] items-center justify-center align-middle text-gold" aria-hidden="true">
+            <svg class="h-full w-full" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.5A9.5 9.5 0 0 1 20.2 7.2" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M21.5 12A9.5 9.5 0 0 1 16.8 20.2" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M12 21.5A9.5 9.5 0 0 1 3.8 16.8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M2.5 12A9.5 9.5 0 0 1 7.2 3.8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="3.4" fill="currentColor"/>
+            </svg>
+          </span><span>n</span>
+        </h1>
+        <p class="mt-1.5 font-ugmserif text-xs font-semibold tracking-[0.06em] text-gold uppercase">Universitas Gadjah Mada</p>
+      </div>
+      <button id="btn-sidebar-close" type="button" aria-label="Tutup menu" class="ml-auto flex h-11 w-11 shrink-0 items-center justify-center rounded-sm text-xl font-bold text-bodydark hover:bg-white/10 hover:text-white lg:hidden">&times;</button>
+    </div>
+
+    <nav class="no-scrollbar flex-1 overflow-y-auto px-4 lg:px-6">
+      <p class="mb-3 mt-2 text-xs font-semibold uppercase tracking-wider text-bodydark">Menu</p>
+      <ul class="flex flex-col gap-1.5">
+        <li>
+          <a href="index.html" class="group flex items-center gap-3 rounded-sm px-4 py-2.5 font-medium text-bodydark duration-200 hover:bg-white/5 hover:text-white">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+            Dashboard
+          </a>
+        </li>
+        <li>
+          <a href="live.html" class="group relative flex items-center gap-3 rounded-sm bg-white/10 px-4 py-2.5 font-medium text-white duration-200">
+            <span class="absolute left-0 top-1/2 h-6 w-1 -translate-y-1/2 rounded-r bg-gold"></span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            Live Monitoring
+            <span id="nav-live-badge" class="ml-auto hidden rounded-sm bg-gold px-2 py-0.5 text-[11px] font-bold tracking-wider text-primarydk">LIVE</span>
+          </a>
+        </li>
+        <li>
+          <a href="analytics.html" class="group flex items-center gap-3 rounded-sm px-4 py-2.5 font-medium text-bodydark duration-200 hover:bg-white/5 hover:text-white">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+            Riwayat &amp; Analitik
+          </a>
+        </li>
+        <li>
+          <a href="cameras.html" class="group flex items-center gap-3 rounded-sm px-4 py-2.5 font-medium text-bodydark duration-200 hover:bg-white/5 hover:text-white">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            Daftar CCTV (Tanpa CV)
+          </a>
+        </li>
+        <li>
+          <a href="wall.html" class="group flex items-center gap-3 rounded-sm px-4 py-2.5 font-medium text-bodydark duration-200 hover:bg-white/5 hover:text-white">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            CCTV Wall
+          </a>
+        </li>
+      </ul>
+
+      <p class="mb-3 mt-8 text-xs font-semibold uppercase tracking-wider text-bodydark">Lainnya</p>
+      <ul class="flex flex-col gap-1.5">
+        <li>
+          <a href="settings.html" class="group flex items-center gap-3 rounded-sm px-4 py-2.5 font-medium text-bodydark duration-200 hover:bg-white/5 hover:text-white">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            Pengaturan
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="px-4 py-5 lg:px-6">
+      <div class="rounded-sm border border-white/10 bg-white/5 p-4">
+        <div class="flex items-center gap-2">
+          <span class="relative flex h-2.5 w-2.5">
+            <span id="conn-ping" class="hidden absolute inline-flex h-full w-full animate-ping rounded-full bg-gold opacity-75"></span>
+            <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-gold"></span>
+          </span>
+          <p class="text-xs font-bold uppercase tracking-wide text-gold" id="conn-label">Menghubungkan...</p>
+        </div>
+        <p class="mt-1.5 text-xs leading-snug text-bodydark" id="conn-sublabel">Memuat status engine CCTV</p>
+      </div>
+    </div>
+  </aside>
+  <div id="sidebar-overlay" class="fixed inset-0 z-30 hidden bg-black/50 lg:hidden"></div>
+
+  <!-- MAIN -->
+  <div id="main-scroll" class="relative flex flex-1 flex-col overflow-y-auto overflow-x-hidden">
+    <!-- Topbar (desain awal) -->
+    <header class="sticky top-0 z-20 flex w-full border-b border-stroke bg-white dark:border-strokedark dark:bg-boxdark">
+      <div class="flex flex-grow items-center justify-between px-4 py-4 shadow-2 md:px-6 2xl:px-11">
+        <div class="flex items-center gap-3">
+          <button id="btn-sidebar-open" type="button" class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm border border-stroke dark:border-strokedark lg:hidden" aria-label="Buka menu">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div class="relative hidden sm:block">
+            <span class="absolute left-4 top-1/2 -translate-y-1/2 text-body">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </span>
+            <input id="cam-search" type="text" placeholder="Cari kamera atau lokasi…"
+              class="w-full rounded-sm border border-stroke bg-transparent py-2.5 pl-11 pr-4 text-sm focus:border-primary dark:border-strokedark dark:bg-boxdark-2 xl:w-96" />
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 2xsm:gap-5">
+          <div class="hidden xl:flex flex-col items-end leading-tight">
+            <span id="clock" class="text-sm font-bold text-black dark:text-white">--:--:--</span>
+          </div>
+          <button id="btn-theme" class="flex h-11 w-11 items-center justify-center rounded-full border border-stroke text-body hover:bg-whiter dark:border-strokedark dark:hover:bg-boxdark-2" aria-label="Ubah tema terang atau gelap" title="Mode gelap/terang">
+            <svg id="icon-moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg id="icon-sun" aria-hidden="true" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+          <div class="flex items-center gap-3">
+            <div class="hidden text-right sm:block leading-tight">
+              <p class="text-sm font-bold text-black dark:text-white" id="header-username">Admin Perpus</p>
+            </div>
+            <div class="flex h-11 w-11 items-center justify-center rounded-full bg-primary text-sm font-bold text-gold ring-2 ring-gold/50" aria-hidden="true">A</div>
+            <button id="btn-logout" aria-label="Keluar dari dashboard" title="Keluar" class="flex h-11 w-11 items-center justify-center rounded-full border border-stroke text-body hover:bg-whiter hover:text-rose-500 dark:border-strokedark dark:hover:bg-boxdark-2">
+              <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-screen-2xl p-4 md:p-6 2xl:p-10">
+
+      <!-- Breadcrumb -->
+      <div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <h2 class="text-2xl font-extrabold tracking-tight text-black dark:text-white">Live Monitoring</h2>
+        <nav>
+          <ol class="flex items-center gap-2 text-sm font-medium">
+            <li><a href="index.html" class="text-body hover:text-primary dark:hover:text-gold">Dashboard</a></li>
+            <li class="text-body">/</li>
+            <li class="text-primary dark:text-gold">Live</li>
+          </ol>
+        </nav>
+      </div>
+
+      <!-- Toolbar filter -->
+      <div id="live-error" class="mb-4 hidden items-center justify-between rounded-sm border border-rose-300 bg-rose-50 px-4 py-3 text-xs text-rose-700 dark:border-rose-500/40 dark:bg-rose-500/10 dark:text-rose-300">
+        <span id="live-error-text">Gagal memuat status kamera.</span>
+        <button id="btn-live-retry" type="button" class="min-h-[44px] rounded-sm bg-rose-600 px-3 py-2 font-semibold text-white">Coba Lagi</button>
+      </div>
+      <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-1 rounded-sm border border-stroke bg-white p-1 dark:border-strokedark dark:bg-boxdark">
+          <button data-filter="all" class="cam-filter min-h-[44px] rounded-sm bg-primary px-3 py-2 text-xs font-bold text-white dark:bg-gold dark:text-primarydk">Semua</button>
+          <button data-filter="running" class="cam-filter min-h-[44px] rounded-sm px-3 py-2 text-xs font-bold text-body transition hover:text-primary dark:hover:text-gold">Berjalan</button>
+          <button data-filter="direct" class="cam-filter min-h-[44px] rounded-sm px-3 py-2 text-xs font-bold text-body transition hover:text-primary dark:hover:text-gold">Kabel/USB</button>
+          <button data-filter="rtsp" class="cam-filter min-h-[44px] rounded-sm px-3 py-2 text-xs font-bold text-body transition hover:text-primary dark:hover:text-gold">RTSP</button>
+          <button data-filter="snapshot" class="cam-filter min-h-[44px] rounded-sm px-3 py-2 text-xs font-bold text-body transition hover:text-primary dark:hover:text-gold">Snapshot</button>
+        </div>
+        <p class="text-xs font-medium text-body"><span id="cam-count-badge" class="font-bold text-black dark:text-white">0</span> kamera · klik kartu untuk fokus &amp; deteksi</p>
+      </div>
+
+      <!-- Panel kamera aktif (gaya kartu putih desain awal) -->
+      <section id="hero-camera" class="mb-6 overflow-hidden rounded-sm border border-stroke bg-white shadow-default dark:border-strokedark dark:bg-boxdark">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-stroke px-5 py-4 dark:border-strokedark sm:px-7">
+          <div class="flex items-center gap-3">
+            <span id="sel-number" class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary text-sm font-bold text-gold">01</span>
+            <div>
+              <div class="flex flex-wrap items-center gap-2">
+                <h3 id="sel-name" class="text-xl font-extrabold tracking-tight text-black dark:text-white">Pilih Kamera</h3>
+                <span id="sel-id-pill" class="rounded-sm bg-whiter px-2 py-0.5 font-mono text-xs font-semibold text-body dark:bg-boxdark-2 dark:text-bodydark">--</span>
+                <span id="sel-status-pill" class="rounded-sm bg-whiter px-2 py-0.5 text-xs font-bold text-body dark:bg-boxdark-2 dark:text-bodydark">Berhenti</span>
+              </div>
+              <p class="text-xs font-medium text-body dark:text-bodydark">
+                <span id="sel-location">--</span> ·
+                <span id="sel-source-badge">Sumber: -</span> ·
+                <span id="sel-mode-badge">Mode: -</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-cam-config" type="button" title="Pengaturan Kamera" class="flex min-h-[44px] items-center gap-1.5 rounded-sm border border-stroke px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-whiter dark:border-strokedark dark:text-white dark:hover:bg-boxdark-2">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              Atur
+            </button>
+            <button id="btn-cam-test" type="button" class="min-h-[44px] rounded-sm border border-stroke px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-whiter dark:border-strokedark dark:text-white dark:hover:bg-boxdark-2">Test Koneksi</button>
+            <button id="btn-cam-start" type="button" class="min-h-[44px] rounded-sm bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-emerald-700">Mulai Deteksi</button>
+            <button id="btn-cam-stop" type="button" class="min-h-[44px] rounded-sm bg-rose-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-rose-700">Stop</button>
+            <button id="btn-cam-enlarge" type="button" class="min-h-[44px] rounded-sm bg-primary px-3.5 py-2 text-xs font-bold text-white hover:bg-primarydk dark:bg-gold dark:text-primarydk">Perbesar</button>
+          </div>
+        </div>
+
+        <p id="sel-action-msg" class="mx-5 mt-3 hidden rounded-sm bg-whiter px-3 py-2 text-xs font-medium text-slate-800 dark:bg-boxdark-2 dark:text-white"></p>
+
+        <div class="relative flex min-h-[320px] w-full items-center justify-center bg-slate-950">
+          <img id="sel-stream-img" class="hidden max-h-[560px] w-full object-contain" alt="Visual Kamera Terpilih" />
+          <div id="sel-placeholder" class="px-6 py-16 text-center text-xs text-slate-300">
+            <p class="text-sm font-bold text-white">Stream Kamera Belum Aktif</p>
+            <p class="mt-1">Klik <strong>Mulai Deteksi</strong> di kanan atas untuk menampilkan visual YOLO + CV.</p>
+          </div>
+        </div>
+
+        <!-- Bar Metrik Bawah Viewport -->
+        <div class="grid grid-cols-2 gap-4 border-t border-stroke px-5 py-3.5 dark:border-strokedark sm:grid-cols-5 sm:px-7">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wide text-body dark:text-bodydark">Orang Terdeteksi</p>
+            <p id="m-person" class="text-xl font-extrabold text-primary dark:text-gold">0</p>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wide text-body dark:text-bodydark">Total Objek</p>
+            <p id="m-total" class="text-xl font-extrabold text-black dark:text-white">0</p>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wide text-body dark:text-bodydark">Masuk / Keluar</p>
+            <p id="m-flow" class="text-xl font-extrabold text-black dark:text-white">0/0</p>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wide text-body dark:text-bodydark">FPS</p>
+            <p id="m-perf" class="text-xl font-extrabold text-black dark:text-white">0</p>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <p class="text-xs font-semibold uppercase tracking-wide text-body dark:text-bodydark">Kelas Objek</p>
+            <div id="m-classes" class="mt-0.5 flex flex-wrap gap-1 text-xs"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Number Slider Kamera -->
+      <section class="mb-6 rounded-sm border border-stroke bg-white px-4 py-3 shadow-default dark:border-strokedark dark:bg-boxdark">
+        <div class="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:gap-3">
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="hidden text-xs font-bold uppercase tracking-wider text-body dark:text-bodydark md:inline">Nomor Kamera</span>
+            <input id="live-jump-input" type="text" aria-label="Loncat nomor atau cari kamera" placeholder="Loncat #no / cari…"
+              class="min-h-[44px] w-full rounded-sm border border-stroke bg-transparent px-3 py-2 text-xs focus:border-primary dark:border-strokedark dark:bg-boxdark-2 sm:w-44" />
+          </div>
+          <div class="flex min-w-0 flex-1 items-center gap-2">
+            <button id="slider-prev" type="button" aria-label="Geser daftar nomor kamera ke kiri" class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm border border-stroke text-slate-700 hover:bg-whiter dark:border-strokedark dark:text-white dark:hover:bg-boxdark-2">&lsaquo;</button>
+            <div id="number-slider" class="no-scrollbar flex flex-1 items-center gap-2 overflow-x-auto py-1"></div>
+            <button id="slider-next" type="button" aria-label="Geser daftar nomor kamera ke kanan" class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm border border-stroke text-slate-700 hover:bg-whiter dark:border-strokedark dark:text-white dark:hover:bg-boxdark-2">&rsaquo;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grid semua CCTV -->
+      <section id="camera-grid" class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3 2xl:gap-6"></section>
+
+      <footer class="py-6 text-center text-xs font-medium text-body">
+        Live Monitoring · vision UGM
+      </footer>
+    </main>
+  </div>
+</div>
+
+<!-- MODAL PENGATURAN KAMERA PER CARD -->
+<div id="cfg-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+  <div class="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-sm border border-stroke bg-white p-6 shadow-2xl dark:border-strokedark dark:bg-boxdark">
+    <div class="mb-4 flex items-center justify-between border-b border-stroke pb-3 dark:border-strokedark">
+      <div>
+        <h3 id="cfg-title" class="text-base font-bold text-black dark:text-white">Pengaturan Kamera</h3>
+        <p id="cfg-subtitle" class="text-xs text-body"></p>
+      </div>
+      <button id="btn-close-cfg" type="button" class="min-h-[44px] rounded-sm border border-stroke px-3 py-2 text-xs font-semibold hover:bg-whiter dark:border-strokedark dark:hover:bg-boxdark-2">Tutup</button>
+    </div>
+
+    <form id="cfg-form" class="grid grid-cols-1 gap-4 text-xs sm:grid-cols-2">
+      <div>
+        <label for="cfg-model" class="mb-1 block font-semibold">Model Deteksi</label>
+        <select id="cfg-model" class="w-full rounded-sm border border-stroke bg-transparent px-3 py-2 dark:border-strokedark dark:bg-boxdark"></select>
+      </div>
+      <div>
+        <label for="cfg-mode" class="mb-1 block font-semibold">Task / Mode Deteksi</label>
+        <select id="cfg-mode" class="w-full rounded-sm border border-stroke bg-transparent px-3 py-2 dark:border-strokedark dark:bg-boxdark">
+          <option value="people_detection">People Detection</option>
+          <option value="counting">People Counting &amp; Line Crossing</option>
+          <option value="tracking">Object Tracking</option>
+          <option value="multi_object">Multi-Object Detection</option>
+        </select>
+      </div>
+      <div>
+        <label for="cfg-conf" class="mb-1 block font-semibold">Confidence (kosongkan = global)</label>
+        <input id="cfg-conf" type="number" step="0.05" min="0.05" max="0.95" placeholder="Ikuti Global" class="w-full rounded-sm border border-stroke bg-transparent px-3 py-2 dark:border-strokedark" />
+      </div>
+      <div>
+        <label for="cfg-imgsz" class="mb-1 block font-semibold">Image Size</label>
+        <select id="cfg-imgsz" class="w-full rounded-sm border border-stroke bg-transparent px-3 py-2 dark:border-strokedark dark:bg-boxdark">
+          <option value="">Ikuti Global</option>
+          <option value="320">320</option>
+          <option value="480">480</option>
+          <option value="640">640</option>
+          <option value="960">960</option>
+        </select>
+      </div>
+      <div>
+        <label for="cfg-capacity" class="mb-1 block font-semibold">Kapasitas Area</label>
+        <input id="cfg-capacity" type="number" min="1" placeholder="mis. 40" class="w-full rounded-sm border border-stroke bg-transparent px-3 py-2 dark:border-strokedark" />
+      </div>
+      <div>
+        <label for="cfg-device" class="mb-1 block font-semibold">Device</label>
+        <select id="cfg-device" class="w-full rounded-sm border border-stroke bg-transparent px-3 py-2 dark:border-strokedark dark:bg-boxdark">
+          <option value="">Ikuti Global</option>
+          <option value="auto">Auto</option>
+          <option value="cpu">CPU</option>
+          <option value="cuda">CUDA GPU</option>
+        </select>
+      </div>
+
+      <div class="sm:col-span-2 rounded-sm border border-stroke p-3 dark:border-strokedark">
+        <p class="mb-2 font-semibold">Aturan OpenCV (CV) Kamera Ini</p>
+        <div class="grid grid-cols-2 gap-2">
+          <label for="cfg-clahe" class="flex items-center gap-2"><input id="cfg-clahe" type="checkbox" /> Koreksi Kontras (CLAHE)</label>
+          <label for="cfg-motion" class="flex items-center gap-2"><input id="cfg-motion" type="checkbox" /> Motion Gating</label>
+          <label for="cfg-filter" class="flex items-center gap-2"><input id="cfg-filter" type="checkbox" /> Filter Noise BBox</label>
+          <label for="cfg-smooth" class="flex items-center gap-2"><input id="cfg-smooth" type="checkbox" /> Smoothing Hitungan</label>
+        </div>
+      </div>
+
+      <div class="sm:col-span-2">
+        <div class="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+          <span class="font-semibold">Objek Target Kamera Ini</span>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-preset="parkiran" class="cfg-preset rounded-sm border border-stroke px-2 py-0.5 text-[10px] font-semibold hover:border-primary dark:border-strokedark">Preset Parkiran</button>
+            <button type="button" data-preset="ruang_baca" class="cfg-preset rounded-sm border border-stroke px-2 py-0.5 text-[10px] font-semibold hover:border-primary dark:border-strokedark">Preset Ruang Baca</button>
+            <button type="button" data-preset="outdoor" class="cfg-preset rounded-sm border border-stroke px-2 py-0.5 text-[10px] font-semibold hover:border-primary dark:border-strokedark">Preset Outdoor/Kucing</button>
+          </div>
+        </div>
+        <div id="cfg-classes" class="grid grid-cols-3 gap-2 rounded-sm border border-stroke p-2.5 dark:border-strokedark sm:grid-cols-4"></div>
+      </div>
+
+      <div class="sm:col-span-2 flex items-center justify-between border-t border-stroke pt-3 dark:border-strokedark">
+        <span id="cfg-status" class="font-medium"></span>
+        <div class="flex gap-2">
+          <a id="cfg-full-link" href="settings.html" class="rounded-sm border border-stroke px-3 py-2 font-semibold hover:bg-whiter dark:border-strokedark dark:hover:bg-boxdark-2">Edit Sumber &rarr;</a>
+          <button type="submit" class="rounded-sm bg-primary px-4 py-2 font-bold text-white hover:bg-primarydk">Simpan Pengaturan</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- MODAL PERBESAR VISUAL KAMERA -->
+<div id="enlarge-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4">
+  <div class="flex w-full max-w-6xl flex-col overflow-hidden rounded-sm border border-strokedark bg-boxdark text-white shadow-2xl">
+    <div class="flex items-center justify-between border-b border-strokedark px-5 py-3">
+      <div class="flex items-center gap-3">
+        <span id="modal-number" class="rounded-sm bg-gold px-2 py-0.5 text-xs font-black text-primarydk">01</span>
+        <h3 id="modal-title" class="text-base font-bold">Kamera</h3>
+        <span id="modal-metrics" class="text-xs text-slate-300"></span>
+      </div>
+      <button id="btn-close-modal" class="rounded-sm border border-strokedark px-3 py-1 text-xs font-semibold hover:bg-white/10">Tutup (Esc)</button>
+    </div>
+    <div class="flex max-h-[82vh] w-full items-center justify-center bg-slate-950">
+      <img id="modal-stream-img" class="hidden max-h-[82vh] w-full object-contain" alt="Visual Diperbesar" />
+      <p id="modal-placeholder" class="py-16 text-xs text-slate-400">Stream kamera belum aktif.</p>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/live.js"></script>
+</body>
+</html>

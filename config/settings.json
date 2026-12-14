@@ -1,0 +1,20 @@
+{
+  "model": "yolo11n.pt",
+  "device": "auto",
+  "confidence": 0.3,
+  "iou": 0.5,
+  "imgsz": 640,
+  "detection_mode": "people_detection",
+  "target_classes": [
+    "person"
+  ],
+  "show_boxes": true,
+  "show_track_ids": true,
+  "show_roi": true,
+  "cv_clahe": false,
+  "cv_motion_gate": true,
+  "cv_bbox_filter": true,
+  "cv_smoothing": true,
+  "event_interval_seconds": 2.0,
+  "retention_days": 30
+}

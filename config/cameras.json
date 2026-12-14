@@ -1,0 +1,2974 @@
+{
+  "cameras": [
+    {
+      "camera_id": "1.146-CH03",
+      "name": "Area Parkir",
+      "location": "DVR-01 · Ch 3",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch03.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "rtdetr-l.pt",
+      "device": "cpu",
+      "confidence": 0.25,
+      "iou": null,
+      "imgsz": 960,
+      "cv_clahe": false,
+      "cv_motion_gate": false,
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person",
+        "motorcycle"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat objek: Sepeda Motor, Pepohonan, Tangga, area penjalan kaki, Sepeda motor tertata dengan rapi, Beberapa pengunjung terlihat berlalu-lalang,"
+    },
+    {
+      "camera_id": "1.146-CH05",
+      "name": "Halaman depan perpustakaan",
+      "location": "DVR-01 · Ch 5",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch05.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Sepeda motor, seating area, fasilitas cuci tangan, Terparkir beberapa sepeda motor, Terdapat beberapa pengunjung di outdoor seating area, Terdapat beberapa pengunjung berlalu-lalang",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "1.146-CH06",
+      "name": "gazebo di area innercourt",
+      "location": "DVR-01 · Ch 6",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch06.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Gazebo, seating area, tanaman, Terdapat beberapa pengunjung berlalu-lalang, Terdapat beberapa pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH09",
+      "name": "Ruang koleksi buku",
+      "location": "DVR-01 · Ch 9",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch09.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja baca, rak buku, fasilitas komputer untuk umum, Terdapat beberapa pengunjung berlalu-lalang",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH25",
+      "name": "Area Mushola Wanita lantai 2",
+      "location": "DVR-01 · Ch 25",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch25.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Lemari Mukenah, Sajadah, Kipas angin, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": true,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "1.146-CH29",
+      "name": "Outdoor di area innercourt",
+      "location": "DVR-01 · Ch 29",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch29.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Fasilitas seating area, tanaman, Terdapat pengunjung yang sedang beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH01",
+      "name": "Communal study area",
+      "location": "DVR-02 · Ch 1",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch01.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "rtdetr-l.pt",
+      "device": "",
+      "confidence": 0.55,
+      "iou": null,
+      "imgsz": 960,
+      "cv_clahe": false,
+      "cv_motion_gate": false,
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja baca konvensional, set meja baca lesehan, Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas, Kondisi ruangan penuh pengunjung"
+    },
+    {
+      "camera_id": "1.145-CH02",
+      "name": "Communal study area",
+      "location": "DVR-02 · Ch 2",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch02.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca lesehan, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas, Kondisi ruangan penuh pengunjung",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH03",
+      "name": "Individual Study Station",
+      "location": "DVR-02 · Ch 3",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch03.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Meja sekat mandiri, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas, Kondisi ruangan penuh pengunjung",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH05",
+      "name": "Communal study area",
+      "location": "DVR-02 · Ch 5",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch05.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas, Kondisi ruangan penuh",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH06",
+      "name": "Area Foyer Interaktif",
+      "location": "DVR-02 · Ch 6",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch06.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Sofa santai, tanaman, Terdapat pengunjung bersantai, Terdapat pengunjung berlalu-lalang",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "1.145-CH07",
+      "name": "Communal study area",
+      "location": "DVR-02 · Ch 7",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch07.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": true,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "1.145-CH11",
+      "name": "Area Lounge Koleksi",
+      "location": "DVR-02 · Ch 11",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch11.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Sofa dan kursi pengunjung, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH13",
+      "name": "Pintu masuk utama dengan Self-Access Gate",
+      "location": "DVR-02 · Ch 13",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch13.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "rtdetr-l.pt",
+      "device": "cuda",
+      "confidence": 0.25,
+      "iou": null,
+      "imgsz": 960,
+      "cv_clahe": false,
+      "cv_motion_gate": true,
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Meja Resepsionis, Turnstile gate, Terdapat pengunjung berlalu-lalang"
+    },
+    {
+      "camera_id": "1.145-CH15",
+      "name": "Pelataran Utama",
+      "location": "DVR-02 · Ch 15",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch15.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Pepohonan, Kendaraan (Motor, Mobil), Terdapat pengunjung berlalu-lalang",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "1.145-CH18",
+      "name": "Area Lounge Koleksi",
+      "location": "DVR-02 · Ch 18",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch18.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Meja Resepsionis, Sofa Santai, Terdapat petugas resepsionis, terdapat pengunjung",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH20",
+      "name": "Communal study area",
+      "location": "DVR-02 · Ch 20",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch20.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas, Kondisi ruangan penuh",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH21",
+      "name": "Ruang Komputer",
+      "location": "DVR-02 · Ch 21",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch21.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Fasilitas Set meja belajar yang dilengkapi Komputer, Terdapat beberapa pengunjung",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH23",
+      "name": "Communal study area",
+      "location": "DVR-02 · Ch 23",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch23.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas, Kondisi ruangan penuh",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH24",
+      "name": "Communal study area",
+      "location": "DVR-02 · Ch 24",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch24.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca lesehan, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas, Kondisi ruangan penuh",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH26",
+      "name": "Ruang Arsip",
+      "location": "DVR-02 · Ch 26",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch26.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Lemari Dokumen, Lemari Kotak Barang, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": true,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH27",
+      "name": "Outdoor Area",
+      "location": "DVR-02 · Ch 27",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch27.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, tanaman, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH28",
+      "name": "Loker Penitipan Barang Pengunjung",
+      "location": "DVR-02 · Ch 28",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch28.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Meja Pemilah, Lemari Loker, Terdapat pengunjung meletakkan barang di loker",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH29",
+      "name": "Rooftop Lounge",
+      "location": "DVR-02 · Ch 29",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch29.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional,  Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas, Kondisi ruangan penuh",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH30",
+      "name": "Ruang Arsip",
+      "location": "DVR-02 · Ch 30",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch30.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Loker penyimpanan barang, Lemari Kotak Barang, Terdapat siswa magang yang sedang beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": true,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH31",
+      "name": "Ruang Staf",
+      "location": "DVR-02 · Ch 31",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch31.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional,  dokumen, lemari, Terdapat Peralatan teknologi kantor (Leptop, TV), Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.215-CH01",
+      "name": "Ruang Kantor Staff",
+      "location": "NVR-03 · Ch 1",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch01.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja kerja panjang, monitor, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.215-CH02",
+      "name": "Ruang Kantor Staff",
+      "location": "NVR-03 · Ch 2",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch02.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja kerja panjang, monitor, peralatan elektronik staff, tas, tumbler, Terdapat staff yang sedang bertugas,",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.215-CH03",
+      "name": "Communal study area",
+      "location": "NVR-03 · Ch 3",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch03.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional yang umum, Terdapat meja resepsionis, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "6.215-CH04",
+      "name": "Sudut Pintu",
+      "location": "NVR-03 · Ch 4",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch04.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.215-CH05",
+      "name": "Communal study area",
+      "location": "NVR-03 · Ch 5",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch05.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, tanaman, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.215-CH06",
+      "name": "Communal study area",
+      "location": "NVR-03 · Ch 6",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch06.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, set meja lesehan, tanaman, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.215-CH07",
+      "name": "Communal study area",
+      "location": "NVR-03 · Ch 7",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch07.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, set meja lesehantanaman, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.215-CH08",
+      "name": "Communal study area",
+      "location": "NVR-03 · Ch 8",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch08.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, tanaman, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "6.216-CH01",
+      "name": "Bilik Multimedia",
+      "location": "NVR-04 · Ch 1",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch01.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja dengan komputer, Tidak terdapat aktifitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.216-CH02",
+      "name": "Sudut ruang dekat tangga",
+      "location": "NVR-04 · Ch 2",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch02.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: tangga, karpet, lemari penyimpanan barang, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.216-CH03",
+      "name": "Communal study area",
+      "location": "NVR-04 · Ch 3",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch03.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional,  Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.216-CH04",
+      "name": "Communal study area",
+      "location": "NVR-04 · Ch 4",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch04.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional,  Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.216-CH05",
+      "name": "Tempat Penyimpanan/Gudang",
+      "location": "NVR-04 · Ch 5",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch05.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Lemari, barang tidak terpakai, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.216-CH06",
+      "name": "Bilik Multimedia",
+      "location": "NVR-04 · Ch 6",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch06.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja dengan komputer, Tidak terdapat aktifitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.216-CH07",
+      "name": "Communal study area",
+      "location": "NVR-04 · Ch 7",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch07.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional,  Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "6.216-CH08",
+      "name": "Bilik Multimedia",
+      "location": "NVR-04 · Ch 8",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch08.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja dengan komputer, Tidak terdapat aktifitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH02",
+      "name": "Communal study area",
+      "location": "NVR-06 · Ch 2",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch02.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja konvensional, set meja dengan komputer, Tidak terdapat aktifitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH03",
+      "name": "Ruang Arsip",
+      "location": "NVR-06 · Ch 3",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch03.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Loker penyimpanan barang, Lemari Kotak Barang, Kardus, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH04",
+      "name": "Ruang Diskusi",
+      "location": "NVR-06 · Ch 4",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch04.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Meja dan Lemari, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH05",
+      "name": "Ruang Staf",
+      "location": "NVR-06 · Ch 5",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch05.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional,  dokumen, lemari, Terdapat Peralatan teknologi kantor (Leptop, TV), Terdapat aktivitas staf",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH06",
+      "name": "Area Sirkulasi",
+      "location": "NVR-06 · Ch 6",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch06.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: kursi panjang, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH07",
+      "name": "Ruang koleksi buku",
+      "location": "NVR-06 · Ch 7",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch07.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja baca, rak buku, loker barang, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH08",
+      "name": "Area Sirkulasi Ruang Pengolah",
+      "location": "NVR-06 · Ch 8",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch08.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Lukisan, Mading, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH09",
+      "name": "Ruang koleksi buku",
+      "location": "NVR-06 · Ch 9",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch09.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja baca, rak buku, fasilitas komputer umum, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH10",
+      "name": "Terpat Penyimpanan/Gudang",
+      "location": "NVR-06 · Ch 10",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch10.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Lemari, Meja, Loker penyimpanan barang, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH11",
+      "name": "Ruang Arsip",
+      "location": "NVR-06 · Ch 11",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch11.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Lemari Penyimpanan, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "33.156-CH13",
+      "name": "Ruang Staf",
+      "location": "NVR-06 · Ch 13",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch13.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional,  dokumen, lemari, Terdapat Peralatan teknologi kantor (Leptop, TV), Terdapat aktivitas staf",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH02",
+      "name": "Kamera 1.146-CH02",
+      "location": "DVR-01 · Ch 2",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch02.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": false
+    },
+    {
+      "camera_id": "1.145-CH09",
+      "name": "Kamera 1.145-CH09",
+      "location": "DVR-02 · Ch 9",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch09.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH10",
+      "name": "Kamera 1.145-CH10",
+      "location": "DVR-02 · Ch 10",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch10.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 640,
+      "confidence": 0.3,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH22",
+      "name": "Kamera 1.145-CH22",
+      "location": "DVR-02 · Ch 22",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch22.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH07",
+      "name": "Area Selatan Pintu Masuk Utama",
+      "location": "DVR-01 · Ch 7",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch07.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Gazebo, Pepohonan, Terdapat beberapa pengunjung menempati gazebo yang tersedia",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH08",
+      "name": "Taman mini di outdoor area perpustakaan",
+      "location": "DVR-01 · Ch 8",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch08.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Tanaman, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH32",
+      "name": "Ruang koleksi buku",
+      "location": "DVR-02 · Ch 32",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch32.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja baca, rak buku, fasilitas komputer untuk umum, Terdapat beberapa pengunjung berlalu-lalang",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "10.14-CH01",
+      "name": "Ruang Rapat",
+      "location": "NVR-02 · Ch 1",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch01",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Set meja rapat, Sofa, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "10.14-CH02",
+      "name": "Sudut ruang dekat tangga",
+      "location": "NVR-02 · Ch 2",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch02",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: tangga, karpet, lemari penyimpanan barang, Terdapat petugas jaga",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "10.14-CH03",
+      "name": "Tampak Belakang Ruang Seminar",
+      "location": "NVR-02 · Ch 3",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch03",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Kursi peserta seminar, Meja, tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "10.14-CH04",
+      "name": "Communal study area",
+      "location": "NVR-02 · Ch 4",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch04",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "10.14-CH05",
+      "name": "Sudut ruang lalu-lalng",
+      "location": "NVR-02 · Ch 5",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch05",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Meja lengkung, tempat sampah, Tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "10.14-CH06",
+      "name": "Tampak Depan Ruang Seminar",
+      "location": "NVR-02 · Ch 6",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch06",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Kursi peserta seminar, Podium Seminar, Meja, tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "10.14-CH07",
+      "name": "Tampak Tengah Ruang Seminar",
+      "location": "NVR-02 · Ch 7",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch07",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: Kursi peserta seminar, tidak terdapat aktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "10.14-CH08",
+      "name": "Communal study area",
+      "location": "NVR-02 · Ch 8",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch08",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Terdapat Objek: set meja baca konvensional, Terdapat Peralatan teknologi pengunjung (Leptop, Pad, HP), Terdapat Pengunjung beraktivitas",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH01",
+      "name": "Kamera 1.146-CH01",
+      "location": "DVR-01 · Ch 1",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch01.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH04",
+      "name": "Kamera 1.146-CH04",
+      "location": "DVR-01 · Ch 4",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch04.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH10",
+      "name": "Kamera 1.146-CH10",
+      "location": "DVR-01 · Ch 10",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch10.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH11",
+      "name": "Kamera 1.146-CH11",
+      "location": "DVR-01 · Ch 11",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch11.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH12",
+      "name": "Kamera 1.146-CH12",
+      "location": "DVR-01 · Ch 12",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch12.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH13",
+      "name": "Kamera 1.146-CH13",
+      "location": "DVR-01 · Ch 13",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch13.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH14",
+      "name": "Kamera 1.146-CH14",
+      "location": "DVR-01 · Ch 14",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch14.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH15",
+      "name": "Kamera 1.146-CH15",
+      "location": "DVR-01 · Ch 15",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch15.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH16",
+      "name": "Kamera 1.146-CH16",
+      "location": "DVR-01 · Ch 16",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch16.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH17",
+      "name": "Kamera 1.146-CH17",
+      "location": "DVR-01 · Ch 17",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch17.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH18",
+      "name": "Kamera 1.146-CH18",
+      "location": "DVR-01 · Ch 18",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch18.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH19",
+      "name": "Kamera 1.146-CH19",
+      "location": "DVR-01 · Ch 19",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch19.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH20",
+      "name": "Kamera 1.146-CH20",
+      "location": "DVR-01 · Ch 20",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch20.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH21",
+      "name": "Kamera 1.146-CH21",
+      "location": "DVR-01 · Ch 21",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch21.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH22",
+      "name": "Kamera 1.146-CH22",
+      "location": "DVR-01 · Ch 22",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch22.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH23",
+      "name": "Kamera 1.146-CH23",
+      "location": "DVR-01 · Ch 23",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch23.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH24",
+      "name": "Kamera 1.146-CH24",
+      "location": "DVR-01 · Ch 24",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch24.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH26",
+      "name": "Kamera 1.146-CH26",
+      "location": "DVR-01 · Ch 26",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch26.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH27",
+      "name": "Kamera 1.146-CH27",
+      "location": "DVR-01 · Ch 27",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch27.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH28",
+      "name": "Kamera 1.146-CH28",
+      "location": "DVR-01 · Ch 28",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch28.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH30",
+      "name": "Kamera 1.146-CH30",
+      "location": "DVR-01 · Ch 30",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch30.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH31",
+      "name": "Kamera 1.146-CH31",
+      "location": "DVR-01 · Ch 31",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch31.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.146-CH32",
+      "name": "Kamera 1.146-CH32",
+      "location": "DVR-01 · Ch 32",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch32.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH04",
+      "name": "Kamera 1.145-CH04",
+      "location": "DVR-02 · Ch 4",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch04.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH08",
+      "name": "Kamera 1.145-CH08",
+      "location": "DVR-02 · Ch 8",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch08.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH12",
+      "name": "Kamera 1.145-CH12",
+      "location": "DVR-02 · Ch 12",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch12.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH14",
+      "name": "Kamera 1.145-CH14",
+      "location": "DVR-02 · Ch 14",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch14.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH16",
+      "name": "Kamera 1.145-CH16",
+      "location": "DVR-02 · Ch 16",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch16.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH17",
+      "name": "Kamera 1.145-CH17",
+      "location": "DVR-02 · Ch 17",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch17.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH19",
+      "name": "Kamera 1.145-CH19",
+      "location": "DVR-02 · Ch 19",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch19.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": 960,
+      "confidence": 0.25,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "1.145-CH25",
+      "name": "Kamera 1.145-CH25",
+      "location": "DVR-02 · Ch 25",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch25.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH01",
+      "name": "Kamera 33.156-CH01",
+      "location": "NVR-06 · Ch 1",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch01.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH12",
+      "name": "Kamera 33.156-CH12",
+      "location": "NVR-06 · Ch 12",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch12.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH14",
+      "name": "Kamera 33.156-CH14",
+      "location": "NVR-06 · Ch 14",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch14.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH15",
+      "name": "Kamera 33.156-CH15",
+      "location": "NVR-06 · Ch 15",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch15.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    },
+    {
+      "camera_id": "33.156-CH16",
+      "name": "Kamera 33.156-CH16",
+      "location": "NVR-06 · Ch 16",
+      "source_type": "snapshot",
+      "source_config": {
+        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch16.jpg",
+        "poll_interval": 0.5,
+        "auth_type": "basic",
+        "username": "",
+        "password": ""
+      },
+      "model": "",
+      "detection_mode": "people_detection",
+      "target_classes": [
+        "person"
+      ],
+      "capacity": 40,
+      "roi_polygon": [],
+      "counting_line": [],
+      "enabled": false,
+      "notes": "Tidak Ada",
+      "cv_bbox_filter": true,
+      "cv_smoothing": true,
+      "imgsz": null,
+      "confidence": null,
+      "cv_clahe": false,
+      "cv_motion_gate": true
+    }
+  ]
+}

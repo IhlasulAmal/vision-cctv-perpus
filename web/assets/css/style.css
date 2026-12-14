@@ -1,0 +1,84 @@
+/* ===== Style tambahan di luar utility Tailwind ===== */
+
+/* Typography & tabular numbers */
+body {
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.015em;
+}
+
+.tabular-nums,
+#clock,
+#kpi-cameras,
+#kpi-people,
+#kpi-objects,
+#m-person,
+#m-total,
+#m-flow,
+#m-perf,
+table td,
+.slider-num {
+  font-variant-numeric: tabular-nums;
+}
+
+table,
+table td {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+table thead th {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* Base interaction affordances & keyboard focus (R-32, R-39) */
+a[href],
+button:not(:disabled),
+select:not(:disabled),
+input[type="checkbox"]:not(:disabled),
+input[type="radio"]:not(:disabled),
+label[for] {
+  cursor: pointer;
+}
+
+button:disabled,
+select:disabled,
+input:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid #FFD42B;
+  outline-offset: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 8px; }
+.dark ::-webkit-scrollbar-thumb { background: #3d4b5c; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Shadow kecil untuk topbar */
+.shadow-2 { box-shadow: 0 2px 4px rgba(0,0,0,.03); }
+
+/* Select option di dark mode */
+.dark select option { background: #1A222C; color: #AEB7C0; }
+
+/* Respect reduced motion preference (R-39, R-19) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
