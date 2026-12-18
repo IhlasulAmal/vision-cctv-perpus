@@ -24,7 +24,8 @@ cctv-vision/
 │   ├── storage/             # Config store (JSON) & database event (SQLite)
 │   └── vision/              # Ingestion, preprocess, detector, tracker, worker
 ├── config/
-│   ├── cameras.json         # Daftar kamera & konfigurasi per kamera
+│   ├── cameras.example.json # Contoh daftar kamera (alamat server disensor)
+│   ├── cameras.json         # Daftar kamera asli (tidak di-commit)
 │   └── settings.json        # Pengaturan global (model, device, threshold, retensi)
 ├── web/                     # Frontend dashboard (HTML/CSS/JS)
 ├── tests/test_core.py       # Unit test
@@ -52,7 +53,9 @@ cctv-vision/
    APP_PORT=8080
    ```
 
-3. Jalankan server:
+3. Salin `config/cameras.example.json` menjadi `config/cameras.json`, lalu ganti `*****` pada setiap `url` dengan alamat server CCTV yang sebenarnya. File `cameras.json` tidak ikut di-commit.
+
+4. Jalankan server:
 
    ```bash
    python -m app.main
@@ -60,7 +63,7 @@ cctv-vision/
 
    Tambahkan `--no-autostart` jika kamera tidak ingin langsung berjalan saat server dinyalakan.
 
-4. Buka dashboard di `http://127.0.0.1:8080/login.html`. Cek kesehatan API di `http://127.0.0.1:8080/api/v1/health`.
+5. Buka dashboard di `http://127.0.0.1:8080/login.html`. Cek kesehatan API di `http://127.0.0.1:8080/api/v1/health`.
 
 > Bobot model (`yolo11n.pt`, `rtdetr-l.pt`, dll.) tidak disertakan di repository. Ultralytics akan mengunduhnya otomatis saat pertama kali dipakai, atau letakkan file model di folder `models/`.
 

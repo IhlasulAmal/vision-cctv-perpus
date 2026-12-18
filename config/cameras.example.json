@@ -6,7 +6,7 @@
       "location": "DVR-01 · Ch 3",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch03.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch03.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -38,7 +38,7 @@
       "location": "DVR-01 · Ch 5",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch05.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch05.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -66,7 +66,7 @@
       "location": "DVR-01 · Ch 6",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch06.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch06.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -94,7 +94,7 @@
       "location": "DVR-01 · Ch 9",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch09.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch09.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -122,7 +122,7 @@
       "location": "DVR-01 · Ch 25",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch25.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch25.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -150,7 +150,7 @@
       "location": "DVR-01 · Ch 29",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch29.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch29.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -178,7 +178,7 @@
       "location": "DVR-02 · Ch 1",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch01.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch01.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -209,7 +209,7 @@
       "location": "DVR-02 · Ch 2",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch02.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch02.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -237,7 +237,7 @@
       "location": "DVR-02 · Ch 3",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch03.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch03.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -265,7 +265,7 @@
       "location": "DVR-02 · Ch 5",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch05.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch05.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -293,7 +293,7 @@
       "location": "DVR-02 · Ch 6",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch06.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch06.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -321,7 +321,7 @@
       "location": "DVR-02 · Ch 7",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch07.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch07.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -349,7 +349,7 @@
       "location": "DVR-02 · Ch 11",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch11.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch11.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -377,7 +377,7 @@
       "location": "DVR-02 · Ch 13",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch13.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch13.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -408,7 +408,7 @@
       "location": "DVR-02 · Ch 15",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch15.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch15.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -436,7 +436,7 @@
       "location": "DVR-02 · Ch 18",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch18.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch18.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -464,7 +464,7 @@
       "location": "DVR-02 · Ch 20",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch20.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch20.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -492,7 +492,7 @@
       "location": "DVR-02 · Ch 21",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch21.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch21.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -520,7 +520,7 @@
       "location": "DVR-02 · Ch 23",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch23.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch23.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -548,7 +548,7 @@
       "location": "DVR-02 · Ch 24",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch24.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch24.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -576,7 +576,7 @@
       "location": "DVR-02 · Ch 26",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch26.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch26.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -604,7 +604,7 @@
       "location": "DVR-02 · Ch 27",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch27.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch27.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -632,7 +632,7 @@
       "location": "DVR-02 · Ch 28",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch28.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch28.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -660,7 +660,7 @@
       "location": "DVR-02 · Ch 29",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch29.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch29.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -688,7 +688,7 @@
       "location": "DVR-02 · Ch 30",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch30.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch30.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -716,7 +716,7 @@
       "location": "DVR-02 · Ch 31",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch31.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch31.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -744,7 +744,7 @@
       "location": "NVR-03 · Ch 1",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch01.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr03_ch01.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -772,7 +772,7 @@
       "location": "NVR-03 · Ch 2",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch02.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr03_ch02.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -800,7 +800,7 @@
       "location": "NVR-03 · Ch 3",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch03.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr03_ch03.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -828,7 +828,7 @@
       "location": "NVR-03 · Ch 4",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch04.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr03_ch04.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -856,7 +856,7 @@
       "location": "NVR-03 · Ch 5",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch05.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr03_ch05.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -884,7 +884,7 @@
       "location": "NVR-03 · Ch 6",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch06.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr03_ch06.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -912,7 +912,7 @@
       "location": "NVR-03 · Ch 7",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch07.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr03_ch07.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -940,7 +940,7 @@
       "location": "NVR-03 · Ch 8",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr03_ch08.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr03_ch08.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -968,7 +968,7 @@
       "location": "NVR-04 · Ch 1",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch01.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr04_ch01.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -996,7 +996,7 @@
       "location": "NVR-04 · Ch 2",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch02.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr04_ch02.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1024,7 +1024,7 @@
       "location": "NVR-04 · Ch 3",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch03.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr04_ch03.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1052,7 +1052,7 @@
       "location": "NVR-04 · Ch 4",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch04.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr04_ch04.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1080,7 +1080,7 @@
       "location": "NVR-04 · Ch 5",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch05.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr04_ch05.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1108,7 +1108,7 @@
       "location": "NVR-04 · Ch 6",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch06.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr04_ch06.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1136,7 +1136,7 @@
       "location": "NVR-04 · Ch 7",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch07.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr04_ch07.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1164,7 +1164,7 @@
       "location": "NVR-04 · Ch 8",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr04_ch08.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr04_ch08.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1192,7 +1192,7 @@
       "location": "NVR-06 · Ch 2",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch02.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch02.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1220,7 +1220,7 @@
       "location": "NVR-06 · Ch 3",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch03.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch03.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1248,7 +1248,7 @@
       "location": "NVR-06 · Ch 4",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch04.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch04.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1276,7 +1276,7 @@
       "location": "NVR-06 · Ch 5",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch05.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch05.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1304,7 +1304,7 @@
       "location": "NVR-06 · Ch 6",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch06.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch06.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1332,7 +1332,7 @@
       "location": "NVR-06 · Ch 7",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch07.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch07.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1360,7 +1360,7 @@
       "location": "NVR-06 · Ch 8",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch08.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch08.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1388,7 +1388,7 @@
       "location": "NVR-06 · Ch 9",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch09.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch09.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1416,7 +1416,7 @@
       "location": "NVR-06 · Ch 10",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch10.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch10.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1444,7 +1444,7 @@
       "location": "NVR-06 · Ch 11",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch11.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch11.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1472,7 +1472,7 @@
       "location": "NVR-06 · Ch 13",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch13.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch13.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1500,7 +1500,7 @@
       "location": "DVR-01 · Ch 2",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch02.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch02.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1529,7 +1529,7 @@
       "location": "DVR-02 · Ch 9",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch09.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch09.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1558,7 +1558,7 @@
       "location": "DVR-02 · Ch 10",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch10.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch10.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1587,7 +1587,7 @@
       "location": "DVR-02 · Ch 22",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch22.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch22.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1616,7 +1616,7 @@
       "location": "DVR-01 · Ch 7",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch07.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch07.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1644,7 +1644,7 @@
       "location": "DVR-01 · Ch 8",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch08.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch08.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1672,7 +1672,7 @@
       "location": "DVR-02 · Ch 32",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch32.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch32.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1700,7 +1700,7 @@
       "location": "NVR-02 · Ch 1",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch01",
+        "url": "https://*****.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch01",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1729,7 +1729,7 @@
       "location": "NVR-02 · Ch 2",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch02",
+        "url": "https://*****.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch02",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1758,7 +1758,7 @@
       "location": "NVR-02 · Ch 3",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch03",
+        "url": "https://*****.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch03",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1787,7 +1787,7 @@
       "location": "NVR-02 · Ch 4",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch04",
+        "url": "https://*****.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch04",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1816,7 +1816,7 @@
       "location": "NVR-02 · Ch 5",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch05",
+        "url": "https://*****.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch05",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1845,7 +1845,7 @@
       "location": "NVR-02 · Ch 6",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch06",
+        "url": "https://*****.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch06",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1874,7 +1874,7 @@
       "location": "NVR-02 · Ch 7",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch07",
+        "url": "https://*****.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch07",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1903,7 +1903,7 @@
       "location": "NVR-02 · Ch 8",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch08",
+        "url": "https://*****.web.id/cctv-live/api/frame.jpeg?src=nvr02_ch08",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1932,7 +1932,7 @@
       "location": "DVR-01 · Ch 1",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch01.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch01.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1961,7 +1961,7 @@
       "location": "DVR-01 · Ch 4",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch04.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch04.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -1990,7 +1990,7 @@
       "location": "DVR-01 · Ch 10",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch10.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch10.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2019,7 +2019,7 @@
       "location": "DVR-01 · Ch 11",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch11.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch11.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2048,7 +2048,7 @@
       "location": "DVR-01 · Ch 12",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch12.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch12.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2077,7 +2077,7 @@
       "location": "DVR-01 · Ch 13",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch13.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch13.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2106,7 +2106,7 @@
       "location": "DVR-01 · Ch 14",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch14.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch14.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2135,7 +2135,7 @@
       "location": "DVR-01 · Ch 15",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch15.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch15.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2164,7 +2164,7 @@
       "location": "DVR-01 · Ch 16",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch16.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch16.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2193,7 +2193,7 @@
       "location": "DVR-01 · Ch 17",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch17.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch17.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2222,7 +2222,7 @@
       "location": "DVR-01 · Ch 18",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch18.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch18.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2251,7 +2251,7 @@
       "location": "DVR-01 · Ch 19",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch19.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch19.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2280,7 +2280,7 @@
       "location": "DVR-01 · Ch 20",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch20.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch20.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2309,7 +2309,7 @@
       "location": "DVR-01 · Ch 21",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch21.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch21.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2338,7 +2338,7 @@
       "location": "DVR-01 · Ch 22",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch22.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch22.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2367,7 +2367,7 @@
       "location": "DVR-01 · Ch 23",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch23.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch23.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2396,7 +2396,7 @@
       "location": "DVR-01 · Ch 24",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch24.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch24.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2425,7 +2425,7 @@
       "location": "DVR-01 · Ch 26",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch26.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch26.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2454,7 +2454,7 @@
       "location": "DVR-01 · Ch 27",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch27.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch27.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2483,7 +2483,7 @@
       "location": "DVR-01 · Ch 28",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch28.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch28.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2512,7 +2512,7 @@
       "location": "DVR-01 · Ch 30",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch30.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch30.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2541,7 +2541,7 @@
       "location": "DVR-01 · Ch 31",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch31.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch31.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2570,7 +2570,7 @@
       "location": "DVR-01 · Ch 32",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr01_ch32.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr01_ch32.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2599,7 +2599,7 @@
       "location": "DVR-02 · Ch 4",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch04.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch04.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2628,7 +2628,7 @@
       "location": "DVR-02 · Ch 8",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch08.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch08.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2657,7 +2657,7 @@
       "location": "DVR-02 · Ch 12",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch12.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch12.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2686,7 +2686,7 @@
       "location": "DVR-02 · Ch 14",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch14.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch14.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2715,7 +2715,7 @@
       "location": "DVR-02 · Ch 16",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch16.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch16.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2744,7 +2744,7 @@
       "location": "DVR-02 · Ch 17",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch17.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch17.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2773,7 +2773,7 @@
       "location": "DVR-02 · Ch 19",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch19.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch19.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2802,7 +2802,7 @@
       "location": "DVR-02 · Ch 25",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/dvr02_ch25.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/dvr02_ch25.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2831,7 +2831,7 @@
       "location": "NVR-06 · Ch 1",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch01.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch01.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2860,7 +2860,7 @@
       "location": "NVR-06 · Ch 12",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch12.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch12.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2889,7 +2889,7 @@
       "location": "NVR-06 · Ch 14",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch14.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch14.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2918,7 +2918,7 @@
       "location": "NVR-06 · Ch 15",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch15.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch15.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
@@ -2947,7 +2947,7 @@
       "location": "NVR-06 · Ch 16",
       "source_type": "snapshot",
       "source_config": {
-        "url": "https://dts-lab.web.id/cctv-live/snap_cache/nvr06_ch16.jpg",
+        "url": "https://*****.web.id/cctv-live/snap_cache/nvr06_ch16.jpg",
         "poll_interval": 0.5,
         "auth_type": "basic",
         "username": "",
