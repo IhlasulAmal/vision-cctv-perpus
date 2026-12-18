@@ -24,8 +24,7 @@ cctv-vision/
 │   ├── storage/             # Config store (JSON) & database event (SQLite)
 │   └── vision/              # Ingestion, preprocess, detector, tracker, worker
 ├── config/
-│   ├── cameras.example.json # Contoh daftar kamera (alamat server disensor)
-│   ├── cameras.json         # Daftar kamera asli (tidak di-commit)
+│   ├── cameras.json         # Daftar kamera (alamat server disensor *****)
 │   └── settings.json        # Pengaturan global (model, device, threshold, retensi)
 ├── web/                     # Frontend dashboard (HTML/CSS/JS)
 ├── tests/test_core.py       # Unit test
@@ -53,7 +52,7 @@ cctv-vision/
    APP_PORT=8080
    ```
 
-3. Salin `config/cameras.example.json` menjadi `config/cameras.json`, lalu ganti `*****` pada setiap `url` dengan alamat server CCTV yang sebenarnya. File `cameras.json` tidak ikut di-commit.
+3. Di `config/cameras.json`, ganti `*****` pada setiap `url` dengan alamat server CCTV yang sebenarnya.
 
 4. Jalankan server:
 

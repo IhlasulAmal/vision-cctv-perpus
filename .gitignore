@@ -9,5 +9,5 @@ data/*.db-wal
 data/*.db-shm
 models/*.pt
 
-# Konfigurasi kamera asli (berisi alamat server internal)
-config/cameras.json
+# Cadangan konfigurasi kamera asli (berisi alamat server internal)
+config/cameras.asli.json
